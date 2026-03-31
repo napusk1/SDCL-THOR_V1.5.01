@@ -1,0 +1,5 @@
+[1] - [30/01/2024 17:07:50:05] - Conversion from string "30/2/2567" to type 'Date' is not valid.    at Microsoft.VisualBasic.CompilerServices.Conversions.ToDate(String Value)
+   at THOR_BAT.Program.calc_date_pay_int(String acc) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.4.00\SDCL-THOR_V1.4.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\Program.vb:line 1330
+[1] - [30/01/2024 17:07:50:10] - Conversion from string "30/2/2567" to type 'Date' is not valid.    at Microsoft.VisualBasic.CompilerServices.Conversions.ToDate(String Value)
+   at THOR_BAT.Program.get_dt_date_prin_pay(String acc) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.4.00\SDCL-THOR_V1.4.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\Program.vb:line 2493
+   at THOR_BAT.Program.calc_rate(String acc) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.4.00\SDCL-THOR_V1.4.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\Program.vb:line 1412

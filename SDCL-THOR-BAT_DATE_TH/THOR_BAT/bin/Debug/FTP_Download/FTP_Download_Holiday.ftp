@@ -1,0 +1,25 @@
+option batch abort 
+
+# Disable overwrite confirmations
+option confirm off 
+
+# Connect using a password
+open sftp://gis@10.22.51.163 
+#-passphrase="P@ssw0rd"
+
+#location on ftp
+cd /FromINVS/
+#%TIMESTAMP-1D#yyyymmdd%/WSPL2207
+
+#option transfer binary
+option transfer ascii 
+
+lcd "D:\THOR\THORBAT\THOR_BAT\THOR_BAT\bin\Debug\download"
+
+#download files
+get Holiday_%TIMESTAMP#DDMMyyyy%.txt
+#%TIMESTAMP#ddmmyyyy%
+exit
+ 
+
+

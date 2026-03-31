@@ -1,0 +1,23 @@
+option batch abort 
+
+# Disable overwrite confirmations
+option confirm off 
+
+# Connect using a password
+open sftp://masprlis@10.22.51.161 -passphrase="P@ssw0rd"
+
+#location on ftp
+cd /Payment/FromCBS/%TIMESTAMP-1D#yyyymmdd%/WSPL2207
+
+#option transfer binary
+option transfer ascii 
+
+lcd "C:\Users\napusk1\Desktop\key_masprlis\File"
+
+#download files
+get *.txt
+
+exit
+ 
+
+

@@ -1,0 +1,30 @@
+﻿<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>
+        ระบบงานคำนวณอัตราดอกเบี้ย THOR นำเข้า CBS
+    </title>
+    <link rel="icon" href="../images/logo.png" type="image/x-icon">
+
+    <script type="text/javascript">
+        function OpenNew() {
+            var ie7 = (document.all && !window.open && window.XMLHttpRequest) ? true : false;
+            if (ie7) {
+                window.open('', '_parent', '');
+                window.close();
+            }
+            else {
+                this.focus();
+                self.opener = this;
+                self.close();
+
+            }
+            url = "SignInPage.aspx"
+            window.open(url, 'window_tilte', 'location=no,directories=no,fullscreen=no,scrollbars=yes,titlebar=yes,status=no,toolbar=no,menubar=no,left=0px,top=0px,width=' + window.screen.width + ',height=' + window.screen.height + ',resizable=yes')
+        }
+    </script>
+</head>
+<body onload="OpenNew()">
+
+</body>
+</html>

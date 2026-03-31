@@ -1,0 +1,154 @@
+﻿<%@ Master Language="VB" CodeFile="MasterPage.master.vb" Inherits="MasterPage_MasterPage" %>
+
+<!-- -----------------------------------------------------------
+    Createtor              : Napusk1 
+    Date                   : 29/04/2563
+    ------------------------------------------------------------
+    LOG---------------------------------------------------------
+    New                    : Create New Web From 
+    Edit1 (DD/MM/YYYY)     :
+    Edit2 (DD/MM/YYYY)     :
+    Edit3 (DD/MM/YYYY)     :
+    ------------------------------------------------------------ -->
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <title>
+        <asp:Literal ID="MainTitle" runat="server" Text="<%$ AppSettings:title %>" />
+    </title>
+    <link rel="icon" href="../images/logo.png" type="image/x-icon">
+
+    <link href="../Content/bootstrap.min.css" rel="stylesheet" />
+    <script src="../Scripts/jquery-3.5.0.min.js"></script>
+    <script src="../Scripts/bootstrap.min.js"></script>
+    <script src="../Scripts/Utils.js"></script>
+    <script type="text/javascript" src="../sweet_alert/jquery.min.js"></script>
+    <script type="text/javascript" src="../sweet_alert/sweetalert.min.js"></script>
+
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <%--<% Session.Timeout = ConfigurationSettings.AppSettings("session_timeout") %>--%>
+    <form class="form-inline my-2 my-lg-0" id="form1" runat="server" enctype="multipart/form-data">
+        <div class="container-fluid">
+            <div class="row">
+                <nav class="container-fluid navbar navbar-expand-lg navbar-dark bg-pink">
+                    <%--<a class="navbar-brand" href="#">คำนวณดอกเบี้ย THOR</a>--%>
+                    <button class="navbar-toggler" type="button" data-toggle="collapse"
+                        data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav mr-auto">
+                            <li class="nav-item active">
+                                <a class="nav-link" href="../Menu/Menu.aspx">หน้าหลัก <span class="sr-only">(current)</span></a>
+                            </li>
+
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="Menu1"
+                                    role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    <font color="white">การทำงาน</font>
+                                </a>
+                                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <div runat="server" id="TR">
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="Menu2"
+                                    role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    <font color="white">รายงาน</font>
+                                </a>
+                                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <div runat="server" id="RP">
+                                    </div>
+                                </div>
+                            </li>
+
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" id="Menu3"
+                                    role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    <font color="white">จัดการข้อมูล</font>
+                                </a>
+                                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <div runat="server" id="MA">
+                                    </div>
+                                </div>
+                            </li>
+
+
+                        </ul>
+
+                        <span class="navbar-text small">
+                            <asp:Label class="navbar-text" ID="lblUserLogin" runat="server" Text="Label" ForeColor="white"></asp:Label>
+                        </span>
+                        &nbsp;&nbsp;<asp:Button ID="btn_Logout" runat="server" class="btn btn-outline-danger"
+                            Text="Log Out" ForeColor="Black" CausesValidation="false" />
+
+
+                    </div>
+            </div>
+        </div>
+        <div style="width: 100%">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+        </div>
+        </body>
+</html>
+
+<script type="text/javascript">
+
+
+
+    $(function () {
+        $("[id*=btn_Logout]").bind("click", function () {
+            //var id = $(this).closest('tr').find('[id*=thor_ID]').val();
+            //var id = $('[id*=hd_user]').val();
+            swal({
+                title: 'คุณต้องการออกจากระบบใช่หรือไม่',
+                text: '',
+                buttons: {
+                    confirm: "ใช่",
+                    cancel: "ไม่ใช่"
+                },
+                icon: 'warning',
+                closeOnEsc: false,
+                closeOnClickOutside: false,
+            }).then(function (confirm) {
+
+                if (confirm) {
+
+                    $.ajax({
+                        type: 'POST',
+                        url: '../Logout.aspx/logout',
+                        data: "{id:1}",
+                        contentType: 'application/json; charset=utf-8',
+                        dataType: 'json',
+                        success: function (result) {
+
+                            if (result.d == "") {
+                                window.location = document.URL;
+
+                            } else {
+                                return false;
+
+                            }
+                        }
+                    });
+
+                }
+
+
+            });
+            return false;
+        });
+    });
+
+</script>

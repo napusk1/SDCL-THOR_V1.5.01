@@ -1,0 +1,180 @@
+[1] - [13/07/2023 09:22:53:83] - Violation of PRIMARY KEY constraint 'PK_THOR_CompRateInfo'. Cannot insert duplicate key in object 'dbo.THOR_CompRateInfo'. The duplicate key value is (25660712).
+The statement has been terminated.    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at System.Data.SqlClient.SqlDataReader.get_MetaData()
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at System.Data.SqlClient.SqlCommand.ExecuteScalar()
+   at THOR_BAT.Utility.DatabaseConn.getDataOne(String _sql, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 81
+   at THOR_BAT.Utility.DatabaseConn.insertData(String databaseName, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 155
+   at THOR_BAT.Program.P2_THOR_CompRateInfo() in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\Program.vb:line 3575
+[1] - [13/07/2023 09:34:01:67] - Violation of PRIMARY KEY constraint 'PK_THOR_CompRateInfo'. Cannot insert duplicate key in object 'dbo.THOR_CompRateInfo'. The duplicate key value is (25660712).
+The statement has been terminated.    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at System.Data.SqlClient.SqlDataReader.get_MetaData()
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at System.Data.SqlClient.SqlCommand.ExecuteScalar()
+   at THOR_BAT.Utility.DatabaseConn.getDataOne(String _sql, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 81
+   at THOR_BAT.Utility.DatabaseConn.insertData(String databaseName, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 155
+   at THOR_BAT.Program.P2_THOR_CompRateInfo() in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\Program.vb:line 3575
+[1] - [13/07/2023 09:39:42:08] - Violation of PRIMARY KEY constraint 'PK_THOR_CompRateInfo'. Cannot insert duplicate key in object 'dbo.THOR_CompRateInfo'. The duplicate key value is (25660712).
+The statement has been terminated.    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at System.Data.SqlClient.SqlDataReader.get_MetaData()
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at System.Data.SqlClient.SqlCommand.ExecuteScalar()
+   at THOR_BAT.Utility.DatabaseConn.getDataOne(String _sql, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 81
+   at THOR_BAT.Utility.DatabaseConn.insertData(String databaseName, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 155
+   at THOR_BAT.Program.P2_THOR_CompRateInfo() in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\Program.vb:line 3575
+[1] - [13/07/2023 09:43:32:54] - Violation of PRIMARY KEY constraint 'PK_THOR_CompRateInfo'. Cannot insert duplicate key in object 'dbo.THOR_CompRateInfo'. The duplicate key value is (25660712).
+The statement has been terminated.    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at System.Data.SqlClient.SqlDataReader.get_MetaData()
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at System.Data.SqlClient.SqlCommand.ExecuteScalar()
+   at THOR_BAT.Utility.DatabaseConn.getDataOne(String _sql, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 81
+   at THOR_BAT.Utility.DatabaseConn.insertData(String databaseName, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 155
+   at THOR_BAT.Program.P2_THOR_CompRateInfo() in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\Program.vb:line 3575
+[1] - [13/07/2023 09:45:04:44] - Violation of PRIMARY KEY constraint 'PK_THOR_CompRateInfo'. Cannot insert duplicate key in object 'dbo.THOR_CompRateInfo'. The duplicate key value is (25660712).
+The statement has been terminated.    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at System.Data.SqlClient.SqlDataReader.get_MetaData()
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at System.Data.SqlClient.SqlCommand.ExecuteScalar()
+   at THOR_BAT.Utility.DatabaseConn.getDataOne(String _sql, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 81
+   at THOR_BAT.Utility.DatabaseConn.insertData(String databaseName, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 155
+   at THOR_BAT.Program.P2_THOR_CompRateInfo() in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\Program.vb:line 3575
+[1] - [13/07/2023 09:45:21:11] - Violation of PRIMARY KEY constraint 'PK_THOR_CompRateInfo'. Cannot insert duplicate key in object 'dbo.THOR_CompRateInfo'. The duplicate key value is (25660712).
+The statement has been terminated.    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at System.Data.SqlClient.SqlDataReader.get_MetaData()
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at System.Data.SqlClient.SqlCommand.ExecuteScalar()
+   at THOR_BAT.Utility.DatabaseConn.getDataOne(String _sql, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 81
+   at THOR_BAT.Utility.DatabaseConn.insertData(String databaseName, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 155
+   at THOR_BAT.Program.P2_THOR_CompRateInfo() in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\Program.vb:line 3575
+[1] - [13/07/2023 09:46:19:11] - Violation of PRIMARY KEY constraint 'PK_THOR_CompRateInfo'. Cannot insert duplicate key in object 'dbo.THOR_CompRateInfo'. The duplicate key value is (25660712).
+The statement has been terminated.    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at System.Data.SqlClient.SqlDataReader.get_MetaData()
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at System.Data.SqlClient.SqlCommand.ExecuteScalar()
+   at THOR_BAT.Utility.DatabaseConn.getDataOne(String _sql, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 81
+   at THOR_BAT.Utility.DatabaseConn.insertData(String databaseName, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 155
+   at THOR_BAT.Program.P2_THOR_CompRateInfo() in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\Program.vb:line 3575
+[1] - [13/07/2023 09:47:35:63] - Violation of PRIMARY KEY constraint 'PK_THOR_CompRateInfo'. Cannot insert duplicate key in object 'dbo.THOR_CompRateInfo'. The duplicate key value is (25660712).
+The statement has been terminated.    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at System.Data.SqlClient.SqlDataReader.get_MetaData()
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at System.Data.SqlClient.SqlCommand.ExecuteScalar()
+   at THOR_BAT.Utility.DatabaseConn.getDataOne(String _sql, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 81
+   at THOR_BAT.Utility.DatabaseConn.insertData(String databaseName, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 155
+   at THOR_BAT.Program.P2_THOR_CompRateInfo() in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\Program.vb:line 3575
+[1] - [13/07/2023 09:50:08:93] - Violation of PRIMARY KEY constraint 'PK_THOR_CompRateInfo'. Cannot insert duplicate key in object 'dbo.THOR_CompRateInfo'. The duplicate key value is (25660712).
+The statement has been terminated.    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at System.Data.SqlClient.SqlDataReader.get_MetaData()
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at System.Data.SqlClient.SqlCommand.ExecuteScalar()
+   at THOR_BAT.Utility.DatabaseConn.getDataOne(String _sql, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 81
+   at THOR_BAT.Utility.DatabaseConn.insertData(String databaseName, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 155
+   at THOR_BAT.Program.P2_THOR_CompRateInfo() in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\Program.vb:line 3575
+[1] - [13/07/2023 09:50:23:32] - Violation of PRIMARY KEY constraint 'PK_THOR_CompRateInfo'. Cannot insert duplicate key in object 'dbo.THOR_CompRateInfo'. The duplicate key value is (25660712).
+The statement has been terminated.    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at System.Data.SqlClient.SqlDataReader.get_MetaData()
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at System.Data.SqlClient.SqlCommand.ExecuteScalar()
+   at THOR_BAT.Utility.DatabaseConn.getDataOne(String _sql, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 81
+   at THOR_BAT.Utility.DatabaseConn.insertData(String databaseName, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 155
+   at THOR_BAT.Program.P2_THOR_CompRateInfo() in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\Program.vb:line 3575
+[1] - [13/07/2023 09:52:22:90] - Violation of PRIMARY KEY constraint 'PK_THOR_CompRateInfo'. Cannot insert duplicate key in object 'dbo.THOR_CompRateInfo'. The duplicate key value is (25660712).
+The statement has been terminated.    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at System.Data.SqlClient.SqlDataReader.get_MetaData()
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at System.Data.SqlClient.SqlCommand.ExecuteScalar()
+   at THOR_BAT.Utility.DatabaseConn.getDataOne(String _sql, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 81
+   at THOR_BAT.Utility.DatabaseConn.insertData(String databaseName, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 155
+   at THOR_BAT.Program.P2_THOR_CompRateInfo() in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\Program.vb:line 3575
+[1] - [13/07/2023 11:43:01:81] - Violation of PRIMARY KEY constraint 'PK_THOR_CompRateInfo'. Cannot insert duplicate key in object 'dbo.THOR_CompRateInfo'. The duplicate key value is (25660712).
+The statement has been terminated.    at System.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at System.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at System.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at System.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at System.Data.SqlClient.SqlDataReader.get_MetaData()
+   at System.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean async, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry)
+   at System.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at System.Data.SqlClient.SqlCommand.ExecuteScalar()
+   at THOR_BAT.Utility.DatabaseConn.getDataOne(String _sql, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 81
+   at THOR_BAT.Utility.DatabaseConn.insertData(String databaseName, SqlParameter[] param) in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\DatabaseConn.vb:line 155
+   at THOR_BAT.Program.P2_THOR_CompRateInfo() in D:\BOT_THOR_LIBOR\พัฒนาระบบ_V1.2.00\SDCL-THOR_V1.2.00\SDCL-THOR-BAT_DATE_TH\THOR_BAT\Program.vb:line 3588

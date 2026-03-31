@@ -1,0 +1,168 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<log4net>
+  <appender name="TraceLog_Import_holiday" type="log4net.Appender.RollingFileAppender">
+    <file value="Log\Trace\Holiday\"/>
+    <threshold value="ALL" />
+    <appendToFile value="true"/>
+    <!--<lockingModel type="log4net.Appender.FileAppender+MinimalLock"/>-->
+    <rollingStyle value="Composite"/>
+    <maximumFileSize value="5MB"/>
+    <DatePattern value="&quot;&quot;yyyyMMdd&quot;_Trace.log&quot;"/>
+    <maxSizeRollBackups value="30"/>
+    <staticLogFileName value="false"/>
+    <layout type="log4net.Layout.PatternLayout">
+      <conversionPattern value="[%thread] - [%d{dd/MM/yyyy HH:mm:ss:ff}] - %message%newline"/>
+    </layout>
+  </appender>
+
+  <appender name="ErrorLog_Import_holiday" type="log4net.Appender.RollingFileAppender">
+    <file value="Log\Error\Holiday\"/>
+    <threshold value="ALL" />
+    <appendToFile value="true"/>
+    <!--<lockingModel type="log4net.Appender.FileAppender+MinimalLock"/>-->
+    <rollingStyle value="Composite"/>
+    
+    <maximumFileSize value="5MB"/>
+    <DatePattern value="&quot;&quot;yyyyMMdd&quot;_Error.log&quot;"/>
+    <maxSizeRollBackups value="30"/>
+    <staticLogFileName value="false"/>
+    <layout type="log4net.Layout.PatternLayout">
+      <conversionPattern value="[%thread] - [%d{dd/MM/yyyy HH:mm:ss:ff}] - %message%newline"/>
+    </layout>
+  </appender>
+
+  <appender name="TraceLog_update_PaymentDate" type="log4net.Appender.RollingFileAppender">
+    <file value="Log\Trace\PaymentDate\"/>
+    <threshold value="ALL" />
+    <appendToFile value="true"/>
+    <!--<lockingModel type="log4net.Appender.FileAppender+MinimalLock"/>-->
+    <rollingStyle value="Composite"/>
+    
+    <maximumFileSize value="5MB"/>
+    <DatePattern value="&quot;&quot;yyyyMMdd&quot;_Trace.log&quot;"/>
+    <maxSizeRollBackups value="30"/>
+    <staticLogFileName value="false"/>
+    <layout type="log4net.Layout.PatternLayout">
+      <conversionPattern value="[%thread] - [%d{dd/MM/yyyy HH:mm:ss:ff}] - %message%newline"/>
+    </layout>
+  </appender>
+
+  <appender name="ErrorLog_update_PaymentDate" type="log4net.Appender.RollingFileAppender">
+    <file value="Log\Error\PaymentDate\"/>
+    <threshold value="ALL" />
+    <appendToFile value="true"/>
+    <!--<lockingModel type="log4net.Appender.FileAppender+MinimalLock"/>-->
+    <rollingStyle value="Composite"/>
+    
+    <maximumFileSize value="5MB"/>
+    <DatePattern value="&quot;&quot;yyyyMMdd&quot;_Error.log&quot;"/>
+    <maxSizeRollBackups value="30"/>
+    <staticLogFileName value="false"/>
+    <layout type="log4net.Layout.PatternLayout">
+      <conversionPattern value="[%thread] - [%d{dd/MM/yyyy HH:mm:ss:ff}] - %message%newline"/>
+    </layout>
+  </appender>
+
+  <appender name="TraceLogger_calc_rate_sent_cbs" type="log4net.Appender.RollingFileAppender">
+    <file value="Log\Trace\Calc_Rate_CBS\"/>
+    <threshold value="ALL" />
+    <appendToFile value="true"/>
+    <!--<lockingModel type="log4net.Appender.FileAppender+MinimalLock"/>-->
+    <rollingStyle value="Composite"/>
+    
+    <maximumFileSize value="5MB"/>
+    <DatePattern value="&quot;&quot;yyyyMMdd&quot;_Trace.log&quot;"/>
+    <maxSizeRollBackups value="30"/>
+    <staticLogFileName value="false"/>
+    <layout type="log4net.Layout.PatternLayout">
+      <conversionPattern value="[%thread] - [%d{dd/MM/yyyy HH:mm:ss:ff}] - %message%newline"/>
+    </layout>
+  </appender>
+
+  <appender name="ErrorLogger_calc_rate_sent_cbs" type="log4net.Appender.RollingFileAppender">
+    <file value="Log\Error\Calc_Rate_CBS\"/>
+    <threshold value="ALL" />
+    <appendToFile value="true"/>
+    <!--<lockingModel type="log4net.Appender.FileAppender+MinimalLock"/>-->
+    <rollingStyle value="Composite"/>
+    
+    <maximumFileSize value="5MB"/>
+    <DatePattern value="&quot;&quot;yyyyMMdd&quot;_Error.log&quot;"/>
+    <maxSizeRollBackups value="30"/>
+    <staticLogFileName value="false"/>
+    <layout type="log4net.Layout.PatternLayout">
+      <conversionPattern value="[%thread] - [%d{dd/MM/yyyy HH:mm:ss:ff}] - %message%newline"/>
+    </layout>
+  </appender>
+
+  <appender name="TraceLogger_mng_THOR_CompRateInfo" type="log4net.Appender.RollingFileAppender">
+    <file value="Log\Trace\mng_THOR_CompRateInfo\"/>
+    <threshold value="ALL" />
+    <appendToFile value="true"/>
+    <!--<lockingModel type="log4net.Appender.FileAppender+MinimalLock"/>-->
+    <rollingStyle value="Composite"/>
+    
+    <maximumFileSize value="5MB"/>
+    <DatePattern value="&quot;&quot;yyyyMMdd&quot;_Trace.log&quot;"/>
+    <maxSizeRollBackups value="30"/>
+    <staticLogFileName value="false"/>
+    <layout type="log4net.Layout.PatternLayout">
+      <conversionPattern value="[%thread] - [%d{dd/MM/yyyy HH:mm:ss:ff}] - %message%newline"/>
+    </layout>
+  </appender>
+
+  <appender name="ErrorLogger_mng_THOR_CompRateInfo" type="log4net.Appender.RollingFileAppender">
+    <file value="Log\Error\mng_THOR_CompRateInfo\"/>
+    <threshold value="ALL" />
+    <appendToFile value="true"/>
+    <!--<lockingModel type="log4net.Appender.FileAppender+MinimalLock"/>-->
+    <rollingStyle value="Composite"/>
+    
+    <maximumFileSize value="5MB"/>
+    <DatePattern value="&quot;&quot;yyyyMMdd&quot;_Error.log&quot;"/>
+    <maxSizeRollBackups value="30"/>
+    <staticLogFileName value="false"/>
+    <layout type="log4net.Layout.PatternLayout">
+      <conversionPattern value="[%thread] - [%d{dd/MM/yyyy HH:mm:ss:ff}] - %message%newline"/>
+    </layout>
+  </appender>
+
+  
+  
+  <logger additivity="false" name="TraceLog_Import_holiday">
+    <!-- ALL, OFF  -->
+    <level value="ALL"/>
+    <appender-ref ref="TraceLog_Import_holiday"/>
+  </logger>
+  <logger additivity="false" name="ErrorLog_Import_holiday">
+    <level value="ERROR"/>
+    <appender-ref ref="ErrorLog_Import_holiday" />
+  </logger>
+  <logger additivity="false" name="TraceLog_update_PaymentDate">
+    <!-- ALL, OFF  -->
+    <level value="ALL"/>
+    <appender-ref ref="TraceLog_update_PaymentDate"/>
+  </logger>
+  <logger additivity="false" name="ErrorLog_update_PaymentDate">
+    <level value="ERROR"/>
+    <appender-ref ref="ErrorLog_update_PaymentDate" />
+  </logger>
+  <logger additivity="false" name="TraceLogger_calc_rate_sent_cbs">
+    <!-- ALL, OFF  -->
+    <level value="ALL"/>
+    <appender-ref ref="TraceLogger_calc_rate_sent_cbs"/>
+  </logger>
+  <logger additivity="false" name="ErrorLogger_calc_rate_sent_cbs">
+    <level value="ERROR"/>
+    <appender-ref ref="ErrorLogger_calc_rate_sent_cbs" />
+  </logger>
+  <logger additivity="false" name="TraceLogger_mng_THOR_CompRateInfo">
+    <!-- ALL, OFF  -->
+    <level value="ALL"/>
+    <appender-ref ref="TraceLogger_mng_THOR_CompRateInfo"/>
+  </logger>
+  <logger additivity="false" name="ErrorLogger_mng_THOR_CompRateInfo">
+    <level value="ERROR"/>
+    <appender-ref ref="ErrorLogger_mng_THOR_CompRateInfo" />
+  </logger>
+</log4net>
