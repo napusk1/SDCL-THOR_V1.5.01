@@ -1882,8 +1882,8 @@ Partial Class MasterPage_Default
         ElseIf ddl_pay_day.SelectedValue = "AD" Then
             initddl_pay_date()
             Try
-                ddl_pay_date.SelectedValue = CInt(Right(Utility.clscheckDatetime.ConvertDateDBTh(CDate(txt_start_prom_date.Text)), 2))
-
+                'ddl_pay_date.SelectedValue = CInt(Right(Utility.clscheckDatetime.ConvertDateDBTh(CDate(txt_start_prom_date.Text)), 2))
+                ddl_pay_date.SelectedValue = 1
             Catch ex As Exception
                 ddl_pay_date.Items.Clear()
             End Try
@@ -1941,8 +1941,8 @@ Partial Class MasterPage_Default
                 Else
                     ddl_pay_date.Items.Clear()
                 End If
-                ddl_pay_date.SelectedValue = CInt(Right(Utility.clscheckDatetime.ConvertDateDBTh(CDate(txt_start_prom_date.Text)), 2))
-
+                'ddl_pay_date.SelectedValue = CInt(Right(Utility.clscheckDatetime.ConvertDateDBTh(CDate(txt_start_prom_date.Text)), 2))
+                ddl_pay_date.SelectedValue = 1
 
             Else 'หน่วยรอบการจ่ายดอกเบี้ยเป็นวัน
                 txt_first_payment.Text = CDate(txt_start_prom_date.Text).AddDays(CDbl(ddl_pay_rorb_int.SelectedValue.ToString))
