@@ -107,6 +107,7 @@ Partial Class MasterPage_Default
     Private Sub initddl_pay_date()
         Dim dt As DataTable = Nothing
         ddl_pay_date.Items.Clear()
+        ddl_pay_date.Items.Add(New ListItem("กรุณาเลือก", "0"))
         '*** Default Value ***'
         'ddl_type_loan.Items.Add(New ListItem("=====กรุณาเลือก=====", ""))
         Dim ddl_value As String
@@ -1135,6 +1136,7 @@ Partial Class MasterPage_Default
 
         If Not Me.IsPostBack Then
             initddl_pay_day()
+
             If oUser.USRGroup = "C" Or oUser.USRGroup = "A|C" Then
                 ddl_acc_status.Enabled = True
                 txt_close_date.ReadOnly = True
@@ -1170,7 +1172,6 @@ Partial Class MasterPage_Default
             End If
 
         End If
-
 
         txt_start_prom_date.Attributes.Add("readonly", "readonly")
         txt_first_payint.Attributes.Add("readonly", "readonly")
@@ -1368,6 +1369,8 @@ Partial Class MasterPage_Default
         ElseIf txt_spread.Text.Trim = "" Then
             r = "กรุณากรอกส่วนต่างอัตราดอกเบี้ยที่คิดกับลูกค้า (Spread)"
         ElseIf ddl_pay_day.SelectedValue.ToString = "0" And ddl_rorb_interest.SelectedValue = "M" Then
+            r = "กรุณาเลือก จ่ายดอกเบี้ย/ชำระเงินต้นทุกวันที่"
+        ElseIf ddl_pay_day.SelectedValue.ToString = "AD" And ddl_pay_date.SelectedValue = "0" Then
             r = "กรุณาเลือก จ่ายดอกเบี้ย/ชำระเงินต้นทุกวันที่"
         ElseIf txt_shift.Text.Trim <> "" And CInt(txt_shift.Text.Trim) > 15 Then
 
@@ -1880,10 +1883,11 @@ Partial Class MasterPage_Default
             ddl_pay_date.ClearSelection()
             ddl_pay_date.Items.Clear()
         ElseIf ddl_pay_day.SelectedValue = "AD" Then
+
             initddl_pay_date()
             Try
                 'ddl_pay_date.SelectedValue = CInt(Right(Utility.clscheckDatetime.ConvertDateDBTh(CDate(txt_start_prom_date.Text)), 2))
-                ddl_pay_date.SelectedValue = 1
+                ddl_pay_date.SelectedValue = 0
             Catch ex As Exception
                 ddl_pay_date.Items.Clear()
             End Try
@@ -1942,7 +1946,7 @@ Partial Class MasterPage_Default
                     ddl_pay_date.Items.Clear()
                 End If
                 'ddl_pay_date.SelectedValue = CInt(Right(Utility.clscheckDatetime.ConvertDateDBTh(CDate(txt_start_prom_date.Text)), 2))
-                ddl_pay_date.SelectedValue = 1
+                ddl_pay_date.SelectedValue = 0
 
             Else 'หน่วยรอบการจ่ายดอกเบี้ยเป็นวัน
                 txt_first_payment.Text = CDate(txt_start_prom_date.Text).AddDays(CDbl(ddl_pay_rorb_int.SelectedValue.ToString))
